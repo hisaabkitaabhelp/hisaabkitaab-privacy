@@ -42,7 +42,7 @@
   <div class="chips"><span class="chip">🚫 No ads</span><span class="chip">📵 No internet permission</span><span class="chip">📱 Data stays on your phone</span></div>
 </header>
 <main>
-  <p class="meta">Effective 16 December 2026. This policy applies to the Hisaab Kitaab Android app (package com.suraj.expenses), made available in India.</p>
+  <p class="meta">Effective 18 December 2026. This policy applies to the Hisaab Kitaab Android app (package com.suraj.expenses), made available in India.</p>
 
   <div class="card hi">
     <h2>✨ In short</h2>
@@ -59,7 +59,7 @@
     <h2>📩 What the app reads and why</h2>
     <p><strong>SMS messages (READ_SMS, RECEIVE_SMS).</strong> The app reads messages in your inbox and new incoming messages to find bank, card and UPI transactions, card bill due dates and balances. This is the core feature of the app. Messages that look like one-time passwords (OTPs) are ignored. Other messages that do not look like bank or card messages are not used. The text of the messages that are used is kept in the app's own database on your phone so that the app can show and re-check your transactions.</p>
     <p><strong>Notifications (POST_NOTIFICATIONS).</strong> Used to show budget warnings, bill and repayment reminders and your weekly summary.</p>
-    <p><strong>Notification access (optional, off by default).</strong> Banks have started to stop sending an SMS for small UPI payments. If you turn on "UPI payment notifications" in the app and give notification access in Android Settings, the app reads the notifications that payment apps (such as GPay, PhonePe, Paytm and similar) show when a payment goes through. Notifications of every other app are never looked at. From a payment notification the app keeps the amount, the name, the time and the notification line of that payment, so you can see it in your list. If your bank's SMS for the same payment arrives, it replaces this entry. Only payments that went through are kept; failed, pending, offer and reminder notifications are ignored. This is optional: you can use the app without it, and you can switch it off at any time in Android Settings > Notifications > Device and app notifications (notification access). The data stays on your phone like everything else.</p>
+    <p><strong>Notification access (optional, off by default).</strong> Banks have started to stop sending an SMS for small UPI payments. If you turn on "UPI payment notifications" in the app and give notification access in Android Settings, the app reads the notifications that payment apps and bank apps (such as GPay, PhonePe, Paytm, PayZapp and the apps of banks like HDFC, ICICI, Axis, SBI, IndusInd and Canara) show when a payment goes through. Notifications of every other app are never looked at. From a payment notification the app keeps the amount, the name, the time and the notification line of that payment, so you can see it in your list. If your bank's SMS for the same payment arrives, it replaces this entry. Failed, pending, offer and reminder notifications are ignored. If a payment app's notification is about money but the app cannot read it, its text is kept on your phone under More &gt; Unknown, so you can point out the amount, send its format to us by your own e-mail (you see and can edit it first), or clear it. This is optional: you can use the app without it, and you can switch it off at any time in Android Settings > Notifications > Device and app notifications (notification access). The data stays on your phone like everything else.</p>
     <p><strong>Reminders inside the app.</strong> If SMS reading, notifications or UPI payment access is switched off, the app can show a small reminder on the Home screen and a Setup check in Settings that says what is missing. You can hide the reminder. It only checks the settings of this app on your phone and sends nothing anywhere.</p>
     <p><strong>Fingerprint, face or screen lock (USE_BIOMETRIC).</strong> Used only if you turn on the app lock. The unlock is handled by Android. The app never sees your fingerprint or face and stores no PIN of its own.</p>
   </div>
@@ -67,7 +67,7 @@
   <div class="card">
     <h2>🗂️ What the app stores on your phone</h2>
     <ul>
-      <li>Transactions and the SMS text (or, if you turned on UPI payment notifications, the payment notification line) they came from.</li>
+      <li>Transactions and the SMS text (or, if you turned on UPI payment notifications, the payment notification line) they came from. A payment-app notification that the app could not read is kept as text under More &gt; Unknown until you clear it.</li>
       <li>Notes, tags, categories, budgets, goals, deposits, bill splits and rules you create.</li>
       <li>Your profile, if you add it: name, profile picture, birthday, mobile number, email, city and the name of your employer. The employer name is used only on your phone, to recognise which credit is your salary. The birthday is used only on your phone, to greet you on that day with a notification and a small animation.</li>
       <li>Your Yes or No answers when the app asks whether a large credit is your real salary.</li>
